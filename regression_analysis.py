@@ -13,7 +13,7 @@ import pandas as pd
 from scipy import stats
 
 # Load cleaned dataset
-df = pd.read_csv("movie_cleaned.csv")
+df = pd.read_excel("movie_cleaned.xlsx")
 
 # Independent and dependent variables
 x = df["budget"]
