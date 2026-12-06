@@ -103,5 +103,23 @@ Although production budget is strongly associated with gross revenue, financial 
 - Data storytelling
 - Critical evaluation of analytical results
 
+## Dashboard Preview
+
+### Page 1: Project Overview & Data Preparation
+![Project Overview](screenshots/01-project-overview.png)
+
+### Page 2: Financial Performance
+![Financial Performance](screenshots/02-financial-performance.png)
+
+### Page 3: Movie Performance
+![Movie Performance](screenshots/03-movie-performance.png)
+
+### Page 4: Regression Analysis & Revenue Prediction
+![Regression Analysis](screenshots/04-regression-analysis.png)
+
+### Page 5: Conclusion & Model Evaluation
+![Conclusion](screenshots/05-conclusion.png)
+
+
 
 **GitHub:** https://github.com/c5mryn
